@@ -9,6 +9,7 @@
 * Use only register type date type in these blocks.  
 * Initial block executes at zero time and then is suspended forever.  
 **Example**= https://github.com/nancydimri23/Verilog-/tree/main/initial_block
-* Always block execute at zero time and execute forever.
+* Always block execute at zero time and execute forever.  
+
  
 
