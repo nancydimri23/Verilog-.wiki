@@ -1,11 +1,14 @@
-**Welcome to the Verilog- wiki**
-**Behavioural modelling**  
+**Welcome to the Verilog- wiki**  
+
+
+# **Behavioural modelling**  
 * Describing the module in the abstraction of the functional operation.  
 * Does not implement module or design using gates.
 * Implementation is done by using the initial and always blocks.  
 **Initial and always block**  
 * Use only register type date type in these blocks.  
-* Initial block executes at zero time and then is suspended forever.
+* Initial block executes at zero time and then is suspended forever.  
+**Example**= https://github.com/nancydimri23/Verilog-/tree/main/initial_block
 * Always block execute at zero time and execute forever.
  
 
